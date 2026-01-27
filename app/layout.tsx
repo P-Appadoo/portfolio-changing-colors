@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import grainImage from "@/public/images/grain.jpg";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,6 +28,10 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <div 
+          className="fixed inset-0 -z-50 opacity-5" 
+          style={{backgroundImage: `url(${grainImage.src})`, backgroundRepeat: 'repeat'}}
+        />
         {children}
       </body>
     </html>

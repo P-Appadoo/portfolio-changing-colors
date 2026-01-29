@@ -89,7 +89,7 @@ const Hero = () => {
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="relative"
+          className=""
         >
           <div
             className="absolute inset-0 rounded-full blur-3xl opacity-40"
@@ -104,15 +104,14 @@ const Hero = () => {
               width={300}
               className="rounded-full"
             />
+            <motion.div
+              animate={{ y: [0, -5, -0] }}
+              transition={{ repeat: Infinity, duration: 3 }}
+              className="absolute -bottom-2 -right-2 bg-gradient-to-r from-purple-500 to-pink-500 px-3 py-1 rounded-full"
+            >
+              Developer
+            </motion.div>
           </div>
-
-          <motion.div
-            animate={{ y: [0, -5, -0] }}
-            transition={{ repeat: Infinity, duration: 3 }}
-            className="absolute -bottom-2 -right-2 bg-gradient-to-r from-purple-500 to-pink-500 px-3 py-1 rounded-full"
-          >
-            Developer
-          </motion.div>
         </motion.div>
       </div>
     </motion.section>
